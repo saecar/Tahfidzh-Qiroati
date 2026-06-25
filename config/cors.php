@@ -19,7 +19,7 @@ return [
 
     'allowed_methods' => ['*'],
 
-    'allowed_origins' => ['https://qiroati-seritifikat.vercel.ap'],
+    'allowed_origins' => ['https://qiroati-seritifikat.vercel.app', 'https://qiroati-seritifikat-qtijd1t3w-mkholilb-maxs-projects.vercel.app'], 
 
     'allowed_origins_patterns' => [],
 
